@@ -1,0 +1,2 @@
+cd backend
+node -e "const db=require('./db'); console.log(db.prepare('SELECT * FROM autores').all())"
