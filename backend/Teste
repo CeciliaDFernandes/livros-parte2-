@@ -1,0 +1,5 @@
+npm run seed
+# 12 livros inseridos (0 já existiam).
+
+npm run seed
+# 0 livros inseridos (12 já existiam).
